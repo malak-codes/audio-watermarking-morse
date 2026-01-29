@@ -47,4 +47,4 @@ The script will load the target audio, embed the watermark, save the resulting f
 This project is licensed under the **MIT License**. See the `LICENSE` file for details.
 
 ## Authors
-- Malak Laham
+- Malak
